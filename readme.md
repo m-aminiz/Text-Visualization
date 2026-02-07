@@ -1,5 +1,7 @@
 ## example of output
 
+Text Visualization of a short section from the novel "The Blind Owl"
+
 ![Description of image](media/screenshot.png)
 
 ## Required Commands
