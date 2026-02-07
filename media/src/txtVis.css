@@ -1,0 +1,165 @@
+.center {
+  margin: auto;
+  width: 50%;
+}
+
+.rtl{
+	direction: rtl;
+    text-align: right;
+}
+
+.textCenter {
+  margin-left: 43%;
+  font-weight: 1000;
+}
+
+.ptextCenter {
+  font-weight: 1000;
+}
+
+.ostan {
+  text-align: center;
+}
+
+.mselect{
+	height: 20%;
+}
+
+.lb-lg {
+  font-size: 20px;
+}
+
+.legend{
+	margin-top: 100px;
+	margin-left: 10px;
+}
+
+.bg-dv {
+    background-image: url('brushed-alum.png');
+    background-size: 400px 400px;
+}
+
+.ag-c1 {
+    background-color: rgb(43, 43, 43);
+    color: rgb(246, 246, 246);
+}
+.ag-c1.ag-bg-opacity-h {
+    background-color: rgba(43, 43, 43, 0.8);
+}
+.ag-c1.ag-bg-opacity-m {
+    background-color: rgba(43, 43, 43, 0.7);
+}
+.ag-c1.ag-bg-opacity-l {
+    background-color: rgba(43, 43, 43, 0.5);
+}
+
+.ag-c2 {
+    background-color: #ecf9f2;
+    color: #d1e0e0;
+}
+.ag-c2.ag-bg-opacity-h {
+    background-color: rgba(221, 27, 27, 0.80);
+}
+.ag-c2.ag-bg-opacity-m {
+    background-color: rgba(221, 27, 27, 0.7);
+}
+.ag-c2.ag-bg-opacity-l {
+    background-color: rgba(221, 27, 27, 0.5);
+}
+
+.ag-c3 {
+    background-color: rgb(234, 229, 129);
+    color: rgb(43, 43, 43);
+}
+.ag-c3.ag-bg-opacity-h {
+    background-color: rgba(234, 229, 129, 0.8);
+}
+.ag-c3.ag-bg-opacity-m {
+    background-color: rgba(234, 229, 129, 0.7);
+}
+.ag-c3.ag-bg-opacity-l {
+    background-color: rgba(234, 229, 129, 0.5);
+}
+
+.ag-c4 {
+    background-color: rgb(250, 250, 250);
+    color: rgb(43, 43, 43);
+}
+.ag-c4.ag-bg-opacity-h {
+    background-color: rgba(250, 250, 250, 0.8);
+}
+.ag-c4.ag-bg-opacity-m {
+    background-color: rgba(250, 250, 250, 0.7);
+}
+.ag-c4.ag-bg-opacity-l {
+    background-color: rgba(250, 250, 250, 0.5);
+}
+
+.ag-c5 {
+    background-color: rgb(100, 100, 100);
+    color: rgb(246, 246, 246);
+}
+.ag-c5.ag-bg-opacity-h {
+    background-color: rgba(100, 100, 100, 0.8);
+}
+.ag-c5.ag-bg-opacity-m {
+    background-color: rgba(100, 100, 100, 0.7);
+}
+.ag-c5.ag-bg-opacity-l {
+    background-color: rgba(100, 100, 100, 0.5);
+}
+
+.ag-selected-element {
+    box-shadow: 0 0 10px blue;
+}
+
+img {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+.img-div {
+    height: 500px;
+    width: 100%;
+}
+
+.select-div{
+	height: 60px;
+    width: 100%;
+}
+
+.img-center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.tcx-bg-img1-b {
+    background-image: url('image/bright-squares.png');
+    background-size: 100px 100px;
+}
+
+.node {
+      cursor: pointer;
+    }
+
+.node:hover {
+  stroke: #131339;
+  stroke-width: 4px;
+}
+
+.node--leaf {
+  fill: white;
+}
+
+.label {
+  font: 10px "Helvetica Neue", Helvetica, Arial, sans-serif;
+  text-anchor: middle;
+  text-shadow: 0 1px 0 #fff, 1px 0 0 #fff, -1px 0 0 #fff, 0 -1px 0 #fff;
+}
+
+.label,
+.node--root,
+.node--leaf {
+  pointer-events: none;
+}

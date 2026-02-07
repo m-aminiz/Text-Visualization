@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+{% block content %}
+  <form method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+
+    <input type="file" class="custom-file-input m-2 " id="customFile" name="myfile">
+    <label class="custom-file-label m-4" for="customFile">  وارد کنید txt فایل متنی خود را با فرمت</label>
+    <input type="number" id="clus" class="form-control col-6 m-1 mb-4" name="num" min="1" placeholder="تعداد خوشه ها را وارد کنید">
+    <input type="submit" id="register" value="ارسال" class="col-6 btn btn-info offset-3">
+  </form>
+{% endblock %}
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+<script>
+// Add the following code if you want the name of the file appear on select
+$(".custom-file-input").on("change", function() {
+  var fileName = $(this).val().split("\\").pop();
+  $(this).siblings(".custom-file-label").addClass("selected").html(fileName);
+});
+
+function buttonState(){
+    $("input").each(function(){
+        $('#register').attr('disabled', 'disabled');
+        if($(this).val() == "" ) return false;
+        $('#register').attr('disabled', '');
+    })
+}
+
+$(function(){
+    $('#register').attr('disabled', 'disabled');
+    $('input').change(buttonState);
+})
+</script>
