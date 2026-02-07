@@ -1,6 +1,6 @@
 ## example of output
 
-![image place holder](https://drive.google.com/file/d/1--BAQVQa3YXWCPtVK43dbBxa5YhLNDIw/view?usp=sharing)
+![Description of image](media/screenshot.png)
 
 ## Required Commands
 
